@@ -1,0 +1,67 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.so
+*.log
+*.sqlite3
+*.pkl
+*.db
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Colab environment files
+/content/sample_data/
+*.ipynb
+
+# Virtual environment
+plant_disease_env_39/
+*.env
+*.venv
+*.envrc
+
+# Detectron2 output files
+output/
+*.pth
+*.pkl
+*.pt
+*.onnx
+*.log
+*.ckpt
+
+# Dataset and image caches
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+*.csv
+*.json
+*.npy
+*.npz
+*.h5
+
+# IDE and system-specific files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Git-related files
+*.lock
+*.bak
+*.swp
+*.tmp
+*.log
+*.bak
+*.old
+*.orig
+*.rej
+
+# TensorBoard logs
+logs/
+*.tfevents
+
+# Model configuration and checkpoints
+config.yml
+*.cfg

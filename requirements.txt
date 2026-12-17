@@ -1,0 +1,6 @@
+torch
+torchvision
+opencv-python
+gradio
+numpy
+# Detectron2 is installed from source; see the README

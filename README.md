@@ -1,6 +1,6 @@
 # Plant Disease Detection System
 
-Train and run a plant-leaf disease detector in the browser. A Gradio app wraps Detectron2 so you can upload a COCO-format dataset, train a Mask R-CNN or Faster R-CNN model, evaluate it and run detection on new leaf images, all without writing code.
+Train and run a plant-leaf disease detector in the browser. A Gradio app wraps Detectron2 so you can upload a COCO-format dataset, train a Faster R-CNN, RetinaNet or Mask R-CNN model, evaluate it and run detection on new leaf images, all without writing code.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
@@ -12,7 +12,7 @@ Train and run a plant-leaf disease detector in the browser. A Gradio app wraps D
 The app (`plant_disease.py`) has four tabs:
 
 1. **Dataset Setup:** upload a zipped COCO dataset; the app finds the `_annotations.coco.json` files, registers the train and test splits and previews annotated samples.
-2. **Model Training:** choose a Detectron2 model-zoo architecture and hyperparameters (iterations, learning rate, batch size) and train with a live progress bar.
+2. **Model Training:** choose Faster R-CNN, RetinaNet or Mask R-CNN from the Detectron2 model zoo and hyperparameters (iterations, learning rate, batch size) and train with a live progress bar.
 3. **Disease Detection:** upload a leaf image, set a confidence threshold and see the detected disease regions drawn on the image.
 4. **Help & Information:** usage notes.
 
